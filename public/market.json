@@ -1,0 +1,1709 @@
+{
+  "date": "2026-12-26",
+  "rate": 11.08,
+  "rateUrl": "https://kambio.ma/change-euro-maroc",
+  "trends": {
+    "geo": "MA",
+    "period": "26/09/2026 – 26/12/2026",
+    "total": 92,
+    "stats": [
+      {
+        "term": "iPhone 13",
+        "avg": 55.54,
+        "days": 88,
+        "peak": 97
+      },
+      {
+        "term": "Nintendo Switch",
+        "avg": 8.89,
+        "days": 28,
+        "peak": 55
+      },
+      {
+        "term": "SSD",
+        "avg": 55.87,
+        "days": 88,
+        "peak": 100
+      },
+      {
+        "term": "AirPods",
+        "avg": 36.58,
+        "days": 74,
+        "peak": 80
+      },
+      {
+        "term": "Samsung Galaxy A56",
+        "avg": 0.02,
+        "days": 1,
+        "peak": 2
+      }
+    ],
+    "url": "https://trends.google.com/trends/explore?date=2026-09-26%202026-12-26&geo=MA&q=iPhone%2013,Nintendo%20Switch,SSD,AirPods,Samsung%20Galaxy%20A56"
+  },
+  "products": [
+    {
+      "id": 1,
+      "name": "Kingston NV3 1 To",
+      "fr": 150.9,
+      "ma": 1799,
+      "category": "Stockage",
+      "condition": "Neuf annoncé",
+      "frSource": {
+        "url": "https://www.alternate.fr/Kingston/NV3-1-To-SSD/html/product/100070710",
+        "host": "alternate.fr",
+        "age": "3 months ago",
+        "stock": "Stock annoncé"
+      },
+      "maSource": {
+        "url": "https://myordi.ma/etiquette-produit/kingston-nv3-1tb-pcie-4-0-nvme-m-2-ssd-snv3s-1000g/",
+        "host": "myordi.ma",
+        "age": "3 months ago",
+        "stock": "Stock annoncé"
+      },
+      "shipping": 0,
+      "note": "SNV3S/1000G des deux côtés. Les deux relevés sont anciens. Vérifier la capacité et le coût de livraison.",
+      "state": "Ancien",
+      "resale": null,
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 2,
+      "name": "Samsung 990 Pro 1 To",
+      "fr": 224.99,
+      "ma": 2399,
+      "category": "Stockage",
+      "condition": "Neuf annoncé",
+      "frSource": {
+        "url": "https://www.pccomponentes.fr/disque-dur-ssd-samsung-990-pro-1-to-pcie-4-0-nvme-m-2",
+        "host": "pccomponentes.fr",
+        "age": "today",
+        "stock": "À vérifier"
+      },
+      "maSource": {
+        "url": "https://telcora.ma/produit/samsung-ssd-990-pro-m-2-pcie-nvme-1tb",
+        "host": "telcora.ma",
+        "age": "last month",
+        "stock": "À vérifier"
+      },
+      "shipping": 0,
+      "note": "La promotion marocaine abaisse le prix de 2 799 à 2 399 DH. PcComponentes affiche 4,8/5 sur 2 006 avis produit.",
+      "state": "À étudier",
+      "resale": null,
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 3,
+      "name": "WD Black SN850X 1 To",
+      "fr": 347.1,
+      "ma": 949,
+      "category": "Stockage",
+      "condition": "Neuf annoncé",
+      "frSource": {
+        "url": "https://rezo.fr/western-digital-sn850x-1-to-wds100t2x0e-00bca0",
+        "host": "rezo.fr",
+        "age": "2 weeks ago",
+        "stock": "Stock annoncé"
+      },
+      "maSource": {
+        "url": "https://gamingparts.ma/fr/product/9891",
+        "host": "gamingparts.ma",
+        "age": "2 months ago",
+        "stock": "Rupture signalée"
+      },
+      "shipping": 0,
+      "note": "Dernier prix connu au Maroc. Rupture signalée par le comparateur. Vérifier aussi la présence du dissipateur.",
+      "state": "Rupture",
+      "resale": null,
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 4,
+      "name": "Crucial P3 Plus 1 To",
+      "fr": 248.75,
+      "ma": 799,
+      "category": "Stockage",
+      "condition": "Neuf annoncé",
+      "frSource": {
+        "url": "https://www.idealo.fr/prix/202052938/crucial-p3-plus-1-to.html",
+        "host": "idealo.fr",
+        "age": "today",
+        "stock": "À vérifier"
+      },
+      "maSource": {
+        "url": "https://www.ultrapc.ma/disques-ssd/9365-crucial-p3-plus-m2-pcie-nvme-1tb-sans-emballage.html",
+        "host": "ultrapc.ma",
+        "age": "2 months ago",
+        "stock": "Rupture signalée"
+      },
+      "shipping": 0,
+      "note": "Référence marocaine CT1000P3PSSD8 sans emballage et en rupture. Impossible de valider la comparaison.",
+      "state": "Rupture",
+      "resale": null,
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 5,
+      "name": "Samsung T7 Shield 1 To",
+      "fr": 229.99,
+      "ma": 2299,
+      "category": "Stockage",
+      "condition": "Neuf annoncé",
+      "frSource": {
+        "url": "https://www.idealo.fr/prix/201922832/samsung-portable-ssd-t7-shield-1-to-noir.html",
+        "host": "idealo.fr",
+        "age": "today",
+        "stock": "À vérifier"
+      },
+      "maSource": {
+        "url": "https://www.ultrapc.ma/disques-durs-externes/7443-samsung-ssd-externe-t7-shield-1-to-noir.html",
+        "host": "ultrapc.ma",
+        "age": "3 months ago",
+        "stock": "Rupture signalée"
+      },
+      "shipping": 0,
+      "note": "Le modèle noir est indiqué en rupture chez UltraPC. Exiger une facture et vérifier le numéro de série.",
+      "state": "Rupture",
+      "resale": null,
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 6,
+      "name": "SanDisk Extreme Portable SSD V2 1 To",
+      "fr": 218.31,
+      "ma": 2699,
+      "category": "Stockage",
+      "condition": "Neuf annoncé",
+      "frSource": {
+        "url": "https://www.idealo.fr/liste/116506757/sandisk-1to.html",
+        "host": "idealo.fr",
+        "age": "today",
+        "stock": "À vérifier"
+      },
+      "maSource": {
+        "url": "https://www.mediazone.ma/product/sandisk-disque-dur-portable-ssd-extreme-1-to-maroc",
+        "host": "mediazone.ma",
+        "age": "today",
+        "stock": "Stock annoncé"
+      },
+      "shipping": 0,
+      "note": "Référence MA SDSSDE61-1T00-G25, en stock et 124 avis affichés. Photo du catalogue MA cohérente. Le prix FR de 169,99 € dans l’extrait mélangeait des variantes. La ligne G25 indique 218,31 €.",
+      "state": "À étudier",
+      "resale": null,
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 7,
+      "name": "Logitech MX Master 3S",
+      "fr": 79.33,
+      "ma": 999,
+      "category": "Périphériques",
+      "condition": "Neuf annoncé",
+      "frSource": {
+        "url": "https://www.idealo.fr/prix/201968116/logitech-mx-master-3s.html",
+        "host": "idealo.fr",
+        "age": "yesterday",
+        "stock": "À vérifier"
+      },
+      "maSource": {
+        "url": "https://www.mediazone.ma/product/souris-sans-fil-logitech-mx-master-3s-maroc",
+        "host": "mediazone.ma",
+        "age": "2 days ago",
+        "stock": "Stock annoncé"
+      },
+      "shipping": 0,
+      "note": "Édition Bluetooth graphite au Maroc avec 91 avis affichés. Vérifier l’inclusion du récepteur Logi Bolt et le vendeur final.",
+      "state": "Variante",
+      "resale": null,
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 8,
+      "name": "Logitech G Pro X Superlight 2 noir",
+      "fr": 119.99,
+      "ma": 1449,
+      "category": "Périphériques",
+      "condition": "Neuf annoncé",
+      "frSource": {
+        "url": "https://www.cybertek.fr/logitech-g-pro-x-superlight-2-143143",
+        "host": "cybertek.fr",
+        "age": "4 days ago",
+        "stock": "Stock annoncé"
+      },
+      "maSource": {
+        "url": "https://mediazone.ma/product/logitech-g-pro-x-superlight-2-souris-gaming-sans-fil-noir-maroc",
+        "host": "mediazone.ma",
+        "age": "4 days ago",
+        "stock": "Stock annoncé"
+      },
+      "shipping": 0,
+      "note": "Noir en stock dans les deux extraits. Vérifier la référence 910-006631. La page marocaine affiche 302 avis produit.",
+      "state": "À étudier",
+      "resale": null,
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 9,
+      "name": "Apple AirPods 4 ANC",
+      "fr": 129.99,
+      "ma": 1999,
+      "category": "Audio",
+      "condition": "Neuf annoncé",
+      "frSource": {
+        "url": "https://www.idealo.fr/prix/204771908/apple-airpods-4-anc.html",
+        "host": "idealo.fr",
+        "age": "yesterday",
+        "stock": "À vérifier"
+      },
+      "maSource": {
+        "url": "https://www.mediazone.ma/product/apple-airpods-4-maroc",
+        "host": "mediazone.ma",
+        "age": "today",
+        "stock": "Stock annoncé"
+      },
+      "shipping": 0,
+      "note": "Référence MA MXP93ZM/A, 93 avis affichés. Comparer uniquement la version ANC. Facture et test de l’appairage indispensables.",
+      "state": "À étudier",
+      "resale": null,
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 10,
+      "name": "Sony WF-1000XM5",
+      "fr": 129.99,
+      "ma": 2190,
+      "category": "Audio",
+      "condition": "Neuf annoncé",
+      "frSource": {
+        "url": "https://www.sony.fr/store/search?query=%3Arelevance%3AnormalSearch%3Atrue%3Acategory%3Agwx-truly-wireless%3AshowSunrise%3Afalse",
+        "host": "sony.fr",
+        "age": "5 days ago",
+        "stock": "À vérifier"
+      },
+      "maSource": {
+        "url": "https://zonetech.ma/product/sony-wf-1000xm5/",
+        "host": "zonetech.ma",
+        "age": "3 months ago",
+        "stock": "Rupture signalée"
+      },
+      "shipping": 0,
+      "note": "Maroc en rupture. La référence Sony France est WF1000XM5P.CE7. Écarter toute comparaison de versions ou couleurs différentes.",
+      "state": "Rupture",
+      "resale": null,
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 11,
+      "name": "Samsung Galaxy Buds3 Pro",
+      "fr": 212.71,
+      "ma": 2020,
+      "category": "Audio",
+      "condition": "Neuf annoncé",
+      "frSource": {
+        "url": "https://www.carrefour.fr/p/samsung-galaxy-buds3-pro-casque-true-wireless-stereo-tws-ecouteurs-appels-musique-usb-type-c-bluetoo-8806095646794",
+        "host": "carrefour.fr",
+        "age": "last month",
+        "stock": "À vérifier"
+      },
+      "maSource": {
+        "url": "https://ooredoo.net.ma/produit/galaxy-buds3-pro/",
+        "host": "ooredoo.net.ma",
+        "age": "last month",
+        "stock": "À vérifier"
+      },
+      "shipping": 4.99,
+      "note": "Vendeur partenaire Stock Electronique noté 4,2/5 sur 1 706 avis. Port FR indiqué de 4,99 €. Disponibilité marocaine à confirmer.",
+      "state": "Ancien",
+      "resale": null,
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 12,
+      "name": "Nintendo Switch Lite",
+      "fr": 186,
+      "ma": 2190,
+      "category": "Jeux",
+      "condition": "Neuf annoncé",
+      "frSource": {
+        "url": "https://www.idealo.fr/prix/6646625/nintendo-switch-lite.html",
+        "host": "idealo.fr",
+        "age": "yesterday",
+        "stock": "À vérifier"
+      },
+      "maSource": {
+        "url": "https://gamingstore.ma/accueil/373-nintendo-switch-lite-prixMaroc.html",
+        "host": "gamingstore.ma",
+        "age": "yesterday",
+        "stock": "À vérifier"
+      },
+      "shipping": 0,
+      "note": "Le tarif français regroupe des coloris. Modèle gris au Maroc. Vérifier la couleur, le chargeur et les joysticks.",
+      "state": "Variante",
+      "resale": null,
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 13,
+      "name": "Nintendo Switch OLED",
+      "fr": 255,
+      "ma": 3999,
+      "category": "Jeux",
+      "condition": "Neuf annoncé",
+      "frSource": {
+        "url": "https://www.carrefour.fr/p/console-switch-oled-bleu-neon-rouge-neon-nintendo-0045496453442",
+        "host": "carrefour.fr",
+        "age": "4 days ago",
+        "stock": "À vérifier"
+      },
+      "maSource": {
+        "url": "https://micromagma.ma/consoles/item/42508-nintendo-switch-modele-oled",
+        "host": "micromagma.ma",
+        "age": "2 days ago",
+        "stock": "À vérifier"
+      },
+      "shipping": 59.99,
+      "note": "Carrefour affiche un partenaire TOV noté 3,1/5 sur 76 avis. Port de 59,99 € à ajouter au prix de 255 €. Offre écartée. La reprise française reste conditionnelle.",
+      "state": "Écarté",
+      "resale": {
+        "value": 120,
+        "url": "https://tech-rachat.com/reprise-nintendo-switch-oled/nintendo-switch-oled-2019.html"
+      },
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 14,
+      "name": "Sony DualSense PS5",
+      "fr": 69.98,
+      "ma": 849,
+      "category": "Jeux",
+      "condition": "Neuf annoncé",
+      "frSource": {
+        "url": "https://www.carrefour.fr/s?q=sans+fil+dualsense",
+        "host": "carrefour.fr",
+        "age": "5 days ago",
+        "stock": "À vérifier"
+      },
+      "maSource": {
+        "url": "https://www.amkoy.ma/product/sony-manette-ps5-dualsense-white-38658",
+        "host": "amkoy.ma",
+        "age": "4 days ago",
+        "stock": "Stock annoncé"
+      },
+      "shipping": 0,
+      "note": "Coloris noir en France et blanc au Maroc. Comparaison indicative. Contrôler les sticks et la référence exacte.",
+      "state": "Variante",
+      "resale": null,
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 15,
+      "name": "iPhone 13 128 Go reconditionné",
+      "fr": 278,
+      "ma": 3249,
+      "category": "Téléphones",
+      "condition": "Seconde main",
+      "frSource": {
+        "url": "https://www.backmarket.fr/fr-fr/p/iphone-13-128-go-minuit-debloque-tout-operateur/ef5660d2-6883-4b81-b47d-86e5720687ef",
+        "host": "backmarket.fr",
+        "age": "today",
+        "stock": "À vérifier"
+      },
+      "maSource": {
+        "url": "https://chawnistore.ma/products/iphone-13-128-go-occasion",
+        "host": "chawnistore.ma",
+        "age": "today",
+        "stock": "À vérifier"
+      },
+      "shipping": 0,
+      "note": "Back Market affiche 4,5/5 pour le produit. Grade, batterie, verrouillage et garantie à rapprocher du modèle d’occasion marocain. Reprise sous réserve de diagnostic.",
+      "state": "À étudier",
+      "resale": {
+        "value": 144,
+        "url": "https://fr.e-recycle.com/fr/reprise/mobile/apple/iphone-13-128go"
+      },
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 16,
+      "name": "Samsung Galaxy A56 128 Go",
+      "fr": 322.97,
+      "ma": 3499,
+      "category": "Téléphones",
+      "condition": "Neuf annoncé",
+      "frSource": {
+        "url": "https://www.idealo.fr/prix/206022816/samsung-galaxy-a56-128gb-awesome-graphite.html",
+        "host": "idealo.fr",
+        "age": "yesterday",
+        "stock": "À vérifier"
+      },
+      "maSource": {
+        "url": "https://micromagma.ma/smartphones/item/88179-Samsung-Galaxy-A56-128Go-8Go-RAM",
+        "host": "micromagma.ma",
+        "age": "yesterday",
+        "stock": "À vérifier"
+      },
+      "shipping": 0,
+      "note": "Comparer les deux versions 128 Go, la RAM, la double SIM et la couverture de garantie. Le prix de détail marocain est déjà proche du coût.",
+      "state": "À étudier",
+      "resale": null,
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 17,
+      "name": "Google Pixel 8a 128 Go",
+      "fr": 299.99,
+      "ma": 3650,
+      "category": "Téléphones",
+      "condition": "Neuf annoncé",
+      "frSource": {
+        "url": "https://www.idealo.fr/prix/204266304/google-pixel-8a-128gb-aloe.html",
+        "host": "idealo.fr",
+        "age": "yesterday",
+        "stock": "À vérifier"
+      },
+      "maSource": {
+        "url": "https://smartgsm.ma/boutique/google-pixel/google-pixel-8a/",
+        "host": "smartgsm.ma",
+        "age": "2 weeks ago",
+        "stock": "À vérifier"
+      },
+      "shipping": 0,
+      "note": "Couleur Aloe en France. Confirmer le marché d’origine, les fréquences réseau et la prise en charge locale du SAV.",
+      "state": "À étudier",
+      "resale": null,
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 18,
+      "name": "JBL Flip 7",
+      "fr": 99.99,
+      "ma": 1540,
+      "category": "Audio",
+      "condition": "Neuf annoncé",
+      "frSource": {
+        "url": "https://www.connexion.fr/tv-image-son/recepteur-enceinte/enceinte-portable-residentielle/914-118532.html",
+        "host": "connexion.fr",
+        "age": "4 days ago",
+        "stock": "À vérifier"
+      },
+      "maSource": {
+        "url": "https://hewta.ma/prix/ecouteurs-enceintes/jbl/flip-7",
+        "host": "hewta.ma",
+        "age": "yesterday",
+        "stock": "Stock annoncé"
+      },
+      "shipping": 0,
+      "note": "Le comparateur marocain indique quatre boutiques en stock. Valider le prix du coloris noir et l’identité du vendeur final.",
+      "state": "À étudier",
+      "resale": null,
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 19,
+      "name": "JBL Charge 6",
+      "fr": 119.99,
+      "ma": 1952,
+      "category": "Audio",
+      "condition": "Neuf annoncé",
+      "frSource": {
+        "url": "https://www.zerobluff.fr/bon-plan/jbl-charge-6",
+        "host": "zerobluff.fr",
+        "age": "yesterday",
+        "stock": "À vérifier"
+      },
+      "maSource": {
+        "url": "https://micromagma.ma/television/enceintes-audio/item/88542-JBL-CHARGE-6",
+        "host": "micromagma.ma",
+        "age": "last month",
+        "stock": "À vérifier"
+      },
+      "shipping": 0,
+      "note": "Prix français repéré sur le modèle rouge via un comparateur. Vérifier le coloris, le marchand et les frais. Référence MA 1200130019555.",
+      "state": "Variante",
+      "resale": null,
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 20,
+      "name": "Anker Soundcore Liberty 4 NC",
+      "fr": 72.9,
+      "ma": 1199,
+      "category": "Audio",
+      "condition": "Neuf annoncé",
+      "frSource": {
+        "url": "https://www.idealo.fr/prix/202962279/soundcore-liberty-4-nc.html",
+        "host": "idealo.fr",
+        "age": "yesterday",
+        "stock": "À vérifier"
+      },
+      "maSource": {
+        "url": "https://tangerois.ma/brand/209-soundcore",
+        "host": "tangerois.ma",
+        "age": "today",
+        "stock": "À vérifier"
+      },
+      "shipping": 0,
+      "note": "Vendeur annoncé AnkerDirect FR. Vérifier la référence 194644133986 au Maroc et la disponibilité avant achat.",
+      "state": "À étudier",
+      "resale": null,
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 21,
+      "name": "Sony WH-1000XM5",
+      "fr": 269.99,
+      "ma": 2900,
+      "category": "Audio",
+      "condition": "Neuf annoncé",
+      "frSource": {
+        "url": "https://www.sony.fr/store/product/wh1000xm5b.ce7/WH-1000XM5-Wireless-Noise-Cancelling-Headphones",
+        "host": "sony.fr",
+        "age": "yesterday",
+        "stock": "À vérifier"
+      },
+      "maSource": {
+        "url": "https://www.allomagic.ma/boutique/objets-connectes/sony-wh",
+        "host": "allomagic.ma",
+        "age": "4 days ago",
+        "stock": "Stock annoncé"
+      },
+      "shipping": 0,
+      "note": "WH désigne le casque. Vérifier la version, les charnières et les accessoires. La boutique française Sony sert de référence.",
+      "state": "À étudier",
+      "resale": null,
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 22,
+      "name": "DJI Osmo Mobile 7",
+      "fr": 73.98,
+      "ma": 999,
+      "category": "Photo et vidéo",
+      "condition": "Neuf annoncé",
+      "frSource": {
+        "url": "https://www.electrodepot.fr/divers-dji-osmo-mobile-7.html",
+        "host": "electrodepot.fr",
+        "age": "last week",
+        "stock": "À vérifier"
+      },
+      "maSource": {
+        "url": "https://agagaming.ma/collections/dji/products/dji-osmo-mobile-7",
+        "host": "agagaming.ma",
+        "age": "2 weeks ago",
+        "stock": "Stock annoncé"
+      },
+      "shipping": 0,
+      "note": "Le marchand marocain affiche une quantité négative et le statut en stock sur la même page. Stock incohérent.",
+      "state": "Écarté",
+      "resale": null,
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 23,
+      "name": "DJI Mic Mini 2 1 TX 1 RX",
+      "fr": 98,
+      "ma": 799,
+      "category": "Photo et vidéo",
+      "condition": "Neuf annoncé",
+      "frSource": {
+        "url": "https://www.idealo.fr/prix/210248721/dji-mic-mini-2-1-tx-1-rx.html",
+        "host": "idealo.fr",
+        "age": "today",
+        "stock": "À vérifier"
+      },
+      "maSource": {
+        "url": "https://camtag.ma/shop/dji-mic-mini-2-single-1-tx-1-rx/",
+        "host": "camtag.ma",
+        "age": "2 weeks ago",
+        "stock": "Stock annoncé"
+      },
+      "shipping": 0,
+      "note": "Comparer le kit simple à un émetteur et un récepteur uniquement. Le tarif marocain est déjà inférieur.",
+      "state": "À étudier",
+      "resale": null,
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 24,
+      "name": "GoPro HERO12 Black",
+      "fr": 290,
+      "ma": 3449,
+      "category": "Photo et vidéo",
+      "condition": "Neuf annoncé",
+      "frSource": {
+        "url": "https://www.digiexpert.fr/foto/cameras-embarquees/gopro-hero12-black-product-4762",
+        "host": "digiexpert.fr",
+        "age": "last month",
+        "stock": "Stock annoncé"
+      },
+      "maSource": {
+        "url": "https://technoinfo.ma/produit/gopro-hero12-black-maroc-camera-5-3k",
+        "host": "technoinfo.ma",
+        "age": "2 days ago",
+        "stock": "Stock annoncé"
+      },
+      "shipping": 0,
+      "note": "La fiche française affiche 290 € TTC. Comparer batterie, étanchéité et kit d’accessoires. Le prix HT ne convient pas à cette simulation.",
+      "state": "Ancien",
+      "resale": null,
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 25,
+      "name": "Elgato Stream Deck MK.2",
+      "fr": 113.99,
+      "ma": 1500,
+      "category": "Périphériques",
+      "condition": "Neuf annoncé",
+      "frSource": {
+        "url": "https://www.connexion.fr/informatique-tablette/petit-peripherique/webcam-micro/97-69602.html",
+        "host": "connexion.fr",
+        "age": "4 days ago",
+        "stock": "À vérifier"
+      },
+      "maSource": {
+        "url": "https://binfomar.ma/produit/elgato-stream-deck-mk-2-controleur-15-touches-lcd/",
+        "host": "binfomar.ma",
+        "age": "6 days ago",
+        "stock": "À vérifier"
+      },
+      "shipping": 0,
+      "note": "Version à 15 touches. Contrôler le pied, le câble USB et le stock au panier.",
+      "state": "À étudier",
+      "resale": null,
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 26,
+      "name": "Logitech Brio 4K",
+      "fr": 99.8,
+      "ma": 1999,
+      "category": "Photo et vidéo",
+      "condition": "Neuf annoncé",
+      "frSource": {
+        "url": "https://www.idealo.fr/prix/206591793/logitech-brio-4k-2025.html",
+        "host": "idealo.fr",
+        "age": "today",
+        "stock": "À vérifier"
+      },
+      "maSource": {
+        "url": "https://www.ultrapc.ma/webcams/11373-logitech-brio-4k-graphite.html",
+        "host": "ultrapc.ma",
+        "age": "last month",
+        "stock": "Rupture signalée"
+      },
+      "shipping": 0,
+      "note": "Photos catalogue FR et MA visuellement cohérentes. UltraPC mentionne 960-001724 et une offre française 960-001718. Le vendeur le moins cher reste à vérifier. Exiger le même EAN.",
+      "state": "Variante",
+      "resale": null,
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 27,
+      "name": "Razer DeathAdder V3 Pro",
+      "fr": 93.16,
+      "ma": 1245,
+      "category": "Périphériques",
+      "condition": "Neuf annoncé",
+      "frSource": {
+        "url": "https://www.carrefour.fr/p/souris-gamer-razer-deathadder-v3-pro-63-g-sans-fil-noir-8886419334057",
+        "host": "carrefour.fr",
+        "age": "last month",
+        "stock": "À vérifier"
+      },
+      "maSource": {
+        "url": "https://rightech.ma/souris-sans-fil-gaming-razer-deathadder-v3-pro-rz01-04630100-r3g1.html",
+        "host": "rightech.ma",
+        "age": "last week",
+        "stock": "Stock annoncé"
+      },
+      "shipping": 4.99,
+      "note": "Partenaire Stock Electronique noté 4,2/5 pour 1 701 avis. Livraison française affichée à 4,99 €. Contrôler le dongle.",
+      "state": "Ancien",
+      "resale": null,
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 28,
+      "name": "HyperX Cloud III Wireless",
+      "fr": 169.99,
+      "ma": 1249,
+      "category": "Audio",
+      "condition": "Neuf annoncé",
+      "frSource": {
+        "url": "https://www.idealo.fr/prix/203242647/hyperx-cloud-iii-wireless-noir.html",
+        "host": "idealo.fr",
+        "age": "yesterday",
+        "stock": "À vérifier"
+      },
+      "maSource": {
+        "url": "https://hewta.ma/prix/casques-gamer/hyperx/cloud-iii-wireless",
+        "host": "hewta.ma",
+        "age": "today",
+        "stock": "Rupture signalée"
+      },
+      "shipping": 0,
+      "note": "Le comparateur marocain ne montre qu’une boutique disponible. Vérifier version sans fil et couleur.",
+      "state": "À étudier",
+      "resale": null,
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 29,
+      "name": "Crucial X9 1 To",
+      "fr": 249,
+      "ma": 1349,
+      "category": "Stockage",
+      "condition": "Neuf annoncé",
+      "frSource": {
+        "url": "https://www.idealo.fr/prix/203335761/crucial-x9-portable.html",
+        "host": "idealo.fr",
+        "age": "today",
+        "stock": "À vérifier"
+      },
+      "maSource": {
+        "url": "https://www.adyastore.ma/products/crucial-x9-1tb-external-portable-ssd-ct1000x9ssd9",
+        "host": "adyastore.ma",
+        "age": "3 months ago",
+        "stock": "À vérifier"
+      },
+      "shipping": 0,
+      "note": "CT1000X9SSD9 au Maroc. Relevé ancien. Distinguer X9 et X9 Pro, contrôler le numéro de série.",
+      "state": "Ancien",
+      "resale": null,
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 30,
+      "name": "Apple Watch SE 2 GPS 40 mm",
+      "fr": 209.99,
+      "ma": 2144,
+      "category": "Montres",
+      "condition": "Neuf annoncé",
+      "frSource": {
+        "url": "https://www.megavente.fr/apple-watch-se-2024-2eme-generation-gps-40mm-boitier-aluminium-starlight-avec-bracelet-sport-s-m-starlight",
+        "host": "megavente.fr",
+        "age": "last month",
+        "stock": "Stock annoncé"
+      },
+      "maSource": {
+        "url": "https://micromagma.ma/smartwatches/item/32644-apple-watch-se-2",
+        "host": "micromagma.ma",
+        "age": "yesterday",
+        "stock": "À vérifier"
+      },
+      "shipping": 0,
+      "note": "La fiche française mentionne 2024, la marocaine 2022. Match incertain même si le boîtier est de 40 mm.",
+      "state": "Variante",
+      "resale": null,
+      "seen": "2026-12-26"
+    },
+    {
+      "name": "HP EliteBook 845 G8 Ryzen 5 16 Go 256 Go",
+      "id": 36,
+      "category": "PC portables",
+      "fr": 349,
+      "ma": 3649,
+      "condition": "Seconde main",
+      "frSource": {
+        "url": "https://pcdiscounts.fr/ordinateur-portable-pas-cher/514-pc-portable-reconditionne-hp-elitebook-845-g8-ryzen5-16go-256ssd-4654876876540.html",
+        "host": "pcdiscounts.fr",
+        "age": "2 weeks ago",
+        "stock": "Stock annoncé"
+      },
+      "maSource": {
+        "url": "https://alqos.ma/p/hp-elitebook-845-g8-ryzen-5-pro-5650u-16gb-256-nvme-14-fhd-ips-fny6um",
+        "host": "alqos.ma",
+        "age": "today",
+        "stock": "Stock annoncé"
+      },
+      "shipping": 0,
+      "note": "Fiche française contradictoire entre 6550U, 5650U et Ryzen 3. Exiger une capture du processeur et le rapport batterie.",
+      "state": "Écarté",
+      "resale": null,
+      "seen": "2026-12-26"
+    },
+    {
+      "name": "Lenovo ThinkPad X280 i5 8 Go 256 Go",
+      "id": 37,
+      "category": "PC portables",
+      "fr": 190,
+      "ma": 2200,
+      "condition": "Seconde main",
+      "frSource": {
+        "url": "https://www.informatiquepascher.fr/lenovo-thinkpad-x280-i5-8go-256go-ssd-wifi-webcam-ecran-12-5-windows-11-pro-f1569939.html",
+        "host": "informatiquepascher.fr",
+        "age": "2 days ago",
+        "stock": "Stock annoncé"
+      },
+      "maSource": {
+        "url": "https://topmachine.ma/produits/lenovo-thinkpad-x280-i5-8eme-gen",
+        "host": "topmachine.ma",
+        "age": "3 weeks ago",
+        "stock": "Stock annoncé"
+      },
+      "shipping": 0,
+      "note": "Format 12,5 pouces. Vérifier le processeur i5 de 8e génération, la capacité batterie, le clavier et le déverrouillage du BIOS.",
+      "state": "À étudier",
+      "resale": null,
+      "seen": "2026-12-26"
+    },
+    {
+      "name": "Dell OptiPlex 3080 Micro i5 8 Go 256 Go",
+      "id": 38,
+      "category": "Mini PC",
+      "fr": 349.94,
+      "ma": 4970,
+      "condition": "Seconde main",
+      "frSource": {
+        "url": "https://ecoportatil.fr/p/dell-optiplex-3080-micro-i5-10400t-8-go-ssd-256-go-a-071026",
+        "host": "ecoportatil.fr",
+        "age": "2 months ago",
+        "stock": "Stock annoncé"
+      },
+      "maSource": {
+        "url": "https://evotrading.ma/produit/dell-optiplex-3080-mffi5-10500t8gb-ram256gb-nvmew11p-grade-a-l065606",
+        "host": "evotrading.ma",
+        "age": "3 weeks ago",
+        "stock": "À vérifier"
+      },
+      "shipping": 0,
+      "note": "Le PC français utilise un i5-10400T, le marocain un i5-10500T avec un délai de 4 à 6 semaines. Modèles différents.",
+      "state": "Variante",
+      "resale": null,
+      "seen": "2026-12-26"
+    },
+    {
+      "name": "Lenovo ThinkCentre M720q Tiny i5 8 Go 256 Go",
+      "id": 39,
+      "category": "Mini PC",
+      "fr": 289.9,
+      "ma": 2490,
+      "condition": "Seconde main",
+      "frSource": {
+        "url": "https://www.laptopservice.fr/ordinateur-de-bureau/32883-lenovo-thinkcentre-m720q-tiny-8go-256go-ssd-w11-3663369373313.html",
+        "host": "laptopservice.fr",
+        "age": "last month",
+        "stock": "Stock annoncé"
+      },
+      "maSource": {
+        "url": "https://www.tera.ma/category-product/pc-bureau/pc-bureau-occasion/",
+        "host": "tera.ma",
+        "age": "today",
+        "stock": "À vérifier"
+      },
+      "shipping": 0,
+      "note": "i5-9400T en France et i5-8400T au Maroc. Vérifier l’alimentation et le processeur. Comparaison indicative uniquement.",
+      "state": "Variante",
+      "resale": null,
+      "seen": "2026-12-26"
+    },
+    {
+      "name": "HP EliteDesk 800 G5 Mini i5 8 Go 256 Go",
+      "id": 40,
+      "category": "Mini PC",
+      "fr": 305.99,
+      "ma": 2300,
+      "condition": "Seconde main",
+      "frSource": {
+        "url": "https://smaaart.fr/3889-hp-elitedesk-800-g5-mini-i5-3ghz-ram-8go-ssd-256go.html",
+        "host": "smaaart.fr",
+        "age": "last month",
+        "stock": "Stock annoncé"
+      },
+      "maSource": {
+        "url": "https://ordikazion.ma/products/hp-elitedesk-800-g5-mini-core-i5-9e-gen-8-go-ssd-256-go-occasion",
+        "host": "ordikazion.ma",
+        "age": "last week",
+        "stock": "Rupture signalée"
+      },
+      "shipping": 0,
+      "note": "La boutique marocaine signale un épuisement. Vérifier la génération exacte du processeur et la présence du chargeur.",
+      "state": "Rupture",
+      "resale": null,
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 41,
+      "name": "Canon EF 50 mm f/1.8 STM",
+      "category": "Photo et vidéo",
+      "fr": 119.99,
+      "ma": 1240,
+      "condition": "Neuf annoncé",
+      "frSource": {
+        "url": "https://www.photospecialist.fr/products/canon-ef-50mm-f1-8-stm",
+        "host": "photospecialist.fr",
+        "age": "3 weeks ago",
+        "stock": "Stock annoncé"
+      },
+      "maSource": {
+        "url": "https://devink.ma/product/objectif-canon-ef-50-mm-f-18-stm-0570c005aa/",
+        "host": "devink.ma",
+        "age": "last week",
+        "stock": "Rupture signalée"
+      },
+      "shipping": 0,
+      "note": "PhotoSpecialist indique 4,63 sur 60 avis. Le vendeur marocain signale une rupture sur la référence 0570C005AA.",
+      "state": "Rupture",
+      "resale": null,
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 43,
+      "name": "Sony ZV-1",
+      "category": "Photo et vidéo",
+      "fr": 399.99,
+      "ma": 4800,
+      "condition": "Seconde main",
+      "frSource": {
+        "url": "https://www.cashexpress.fr/p-81996/1248181/sony-compact-zv-1",
+        "host": "cashexpress.fr",
+        "age": "last month",
+        "stock": "À vérifier"
+      },
+      "maSource": {
+        "url": "https://digitalcamera.ma/product/sony-zv-1/",
+        "host": "digitalcamera.ma",
+        "age": "last month",
+        "stock": "Stock annoncé"
+      },
+      "shipping": 0,
+      "note": "Bon état chez Cash Express et occasion au Maroc. Vérifier le stabilisateur, l’objectif, la batterie et les pixels. Ne pas confondre avec ZV-1F.",
+      "state": "Ancien",
+      "resale": null,
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 44,
+      "name": "Insta360 X4 Standard 8K",
+      "category": "Photo et vidéo",
+      "condition": "Neuf annoncé",
+      "fr": 269.99,
+      "ma": 4300,
+      "shipping": 0,
+      "frSource": {
+        "url": "https://www.cdiscount.com/photo-numerique/camescope-numerique/camera-sport-insta360-x4-noir/f-1120223-ins1713590563663.html",
+        "host": "cdiscount.com",
+        "age": "today",
+        "stock": "Vendeur YRWEX · expédition Cdiscount"
+      },
+      "maSource": {
+        "url": "https://cam7.ma/produit/insta360-x4-standard-bundle-camera-daction-360-8k-414",
+        "host": "cam7.ma",
+        "age": "today",
+        "stock": "4 unités annoncées"
+      },
+      "resale": null,
+      "note": "La caméra noire et les objectifs visibles sur les photos des catalogues concordent. Les 43 avis (4,6/5) portent sur le produit, pas sur YRWEX. Vérifier la facture, la garantie, le pack et le port sans abonnement. Une ancienne offre à 3 990 DH ramènerait le gain sans droits à 26,10 € avec les hypothèses initiales.",
+      "state": "À étudier",
+      "batch": "extension-1",
+      "seen": "2026-12-26",
+      "checks": [
+        {
+          "label": "Comparer le pack standard en France",
+          "url": "https://www.idealo.fr/prix/204161483/insta360-x4-standard-bundle.html"
+        },
+        {
+          "label": "Autre tarif marocain chez Ezone",
+          "url": "https://ezone.ma/produit/insta360-x4-camera-360-8k-prix-maroc"
+        },
+        {
+          "label": "Ancienne offre à 3 990 DH · disponibilité inconnue",
+          "url": "https://artgaming.ma/produit/camera-insta360-x4-360-8k-maroc/"
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "name": "Kindle Paperwhite 2024 · 7″ 16 Go",
+      "category": "Liseuses",
+      "condition": "Neuf annoncé",
+      "fr": 154.99,
+      "ma": 2749,
+      "shipping": 0,
+      "frSource": {
+        "url": "https://ledenicheur.fr/product.php?p=14154114",
+        "host": "ledenicheur.fr",
+        "age": "today",
+        "stock": "Amazon.fr en stock selon LeDénicheur"
+      },
+      "maSource": {
+        "url": "https://ereader.ma/product/kindle-paperwhite/",
+        "host": "ereader.ma",
+        "age": "yesterday",
+        "stock": "En stock selon la fiche"
+      },
+      "resale": null,
+      "note": "Écran 7 pouces et mémoire 16 Go indiqués dans les deux pays. Visuel français cohérent avec une liseuse noire. La version française est annoncée sans publicité. Confirmer la génération, les publicités et la garantie avec l’acheteur. Éviter la confusion avec la 11e génération ou la Signature Edition.",
+      "state": "À étudier",
+      "batch": "extension-1",
+      "seen": "2026-12-26",
+      "checks": [
+        {
+          "label": "Comparer la 12e génération chez LaptopLand",
+          "url": "https://laptopland.ma/products/amazon-kindle-paperwhite-12th-gen-16go-noir-sans-publicit-s"
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "name": "JBL Xtreme 4 noir",
+      "category": "Audio",
+      "condition": "Neuf annoncé",
+      "fr": 199.99,
+      "ma": 3299,
+      "shipping": 0,
+      "frSource": {
+        "url": "https://www.boulanger.com/ref/1227131",
+        "host": "boulanger.com",
+        "age": "today",
+        "stock": "Vendu et expédié par Boulanger"
+      },
+      "maSource": {
+        "url": "https://micromagma.ma/television/enceintes-audio/item/88547-JBL-Xtreme-4-Noir",
+        "host": "micromagma.ma",
+        "age": "today",
+        "stock": "Ajout au panier proposé"
+      },
+      "resale": null,
+      "note": "Boulanger affiche 4,7/5 sur 37 avis et une enceinte noire sans chargeur. Le visuel français porte le code 1200130025709, la fiche marocaine mentionne 1200130008184. Confirmer le code-barres et le contenu du carton avant de comparer. Plus encombrante que les autres pistes.",
+      "state": "Variante",
+      "batch": "extension-1",
+      "seen": "2026-12-26",
+      "checks": [
+        {
+          "label": "Référence européenne sur JBL",
+          "url": "https://fr.jbl.com/XTREME-4-NA.html"
+        },
+        {
+          "label": "Autre code-barres relevé pour la JBL noire",
+          "url": "https://lcd-phone.com/fr/enceinte-haut-parleur/33057-enceinte-bluetooth-portable-jbl-xtreme-4-noir-jblxtreme4blkuk-1200130008184.html"
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "name": "Sony ULT WEAR WH-ULT900N noir",
+      "category": "Audio",
+      "condition": "Neuf annoncé",
+      "fr": 109.99,
+      "ma": 1990,
+      "shipping": 0,
+      "frSource": {
+        "url": "https://www.sony.fr/store/product/whult900nb.ce7/S%C3%A9rie-ULT-POWER-SOUND-Casque-%C3%A0-r%C3%A9duction-de-bruit-sans-fil-ULT-WEAR",
+        "host": "sony.fr",
+        "age": "today",
+        "stock": "Boutique Sony · panier proposé"
+      },
+      "maSource": {
+        "url": "https://etceinfo.ma/shop/whult900n-bce-casque-sans-fil-a-reduction-de-bruit-sony-ult-wear-ult900n-noir-whult900n-bce-635",
+        "host": "etceinfo.ma",
+        "age": "yesterday",
+        "stock": "Disponible selon stock"
+      },
+      "resale": null,
+      "note": "Sony a signalé un risque de fissures de l’arceau sur certains numéros de série. Contrôler les deux axes, la référence et la prise en charge avant tout achat. Vérifier aussi les suffixes CE7 et BCE.",
+      "state": "Écarté",
+      "batch": "extension-1",
+      "seen": "2026-12-26",
+      "checks": [
+        {
+          "label": "Avis de réparation de Sony et numéros de série",
+          "url": "https://www.sony.fr/electronics/support/audio-video-headphones/articles/00349835"
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "name": "RØDE Wireless Micro USB-C orange",
+      "category": "Audio",
+      "condition": "Neuf annoncé",
+      "fr": 89.99,
+      "ma": 1899,
+      "shipping": 0,
+      "frSource": {
+        "url": "https://digistore.fr/rode-wirelessmicro-c-orange/",
+        "host": "digistore.fr",
+        "age": "today",
+        "stock": "Sur commande · 14 à 30 jours ou plus"
+      },
+      "maSource": {
+        "url": "https://nextlevelpc.ma/microphones-sans-fil/97293-rode-wireless-micro-usb-c-orange.html",
+        "host": "nextlevelpc.ma",
+        "age": "today",
+        "stock": "En stock selon la fiche"
+      },
+      "resale": null,
+      "note": "La version orange USB-C WIMICROCORA est affichée au Maroc. Le vendeur français annonce un délai long sans stock immédiat. Le prix marocain peut changer avant la livraison. Ne pas confondre avec la prise Lightning.",
+      "state": "Écarté",
+      "batch": "extension-1",
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 49,
+      "name": "PlayStation Portal blanc",
+      "category": "Jeux",
+      "condition": "Neuf annoncé",
+      "fr": 232,
+      "ma": 2850,
+      "shipping": 0,
+      "frSource": {
+        "url": "https://www.idealo.fr/prix/203189444/sony-playstation-portal.html",
+        "host": "idealo.fr",
+        "age": "today",
+        "stock": "Prix sur comparateur"
+      },
+      "maSource": {
+        "url": "https://lqitha.ma/fr/p/7z8j6qkx-playstation-portal",
+        "host": "lqitha.ma",
+        "age": "today",
+        "stock": "Offre GZ Gaming Zone · stock non indiqué"
+      },
+      "resale": null,
+      "note": "Le comparateur français distingue le blanc du noir. Au Maroc, le prix bas ne confirme pas le coloris. Une fiche blanche à 3 549 DH surestimerait la marge si l’offre concurrente à 2 850 DH est disponible.",
+      "state": "Variante",
+      "batch": "extension-1",
+      "seen": "2026-12-26",
+      "checks": [
+        {
+          "label": "Comparer le modèle blanc chez Toko",
+          "url": "https://www.toko.ma/gaming/sony/console-portable-sony-playstation-portal-blanc-6288/"
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "name": "Fujifilm Instax Mini Evo noir",
+      "category": "Photo et vidéo",
+      "condition": "Neuf annoncé",
+      "fr": 184.9,
+      "ma": 2499,
+      "shipping": 0,
+      "frSource": {
+        "url": "https://www.idealo.fr/prix/202897643/fujifilm-instax-mini-evo-noir.html",
+        "host": "idealo.fr",
+        "age": "yesterday",
+        "stock": "Dernière unité signalée sur une offre"
+      },
+      "maSource": {
+        "url": "https://www.ultrapc.ma/appareils-photo/12959-fujifilm-instax-mini-evo-noir.html",
+        "host": "ultrapc.ma",
+        "age": "today",
+        "stock": "Sur commande fournisseur"
+      },
+      "resale": null,
+      "note": "Le prix français inclut le port. Le tarif marocain inclut une remise, avec commande fournisseur uniquement. Vérifier le connecteur USB et la présence éventuelle de films dans les deux packs.",
+      "state": "À étudier",
+      "batch": "extension-1",
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 51,
+      "name": "Kobo Clara Colour 16 Go",
+      "category": "Liseuses",
+      "condition": "Neuf annoncé",
+      "fr": 169.99,
+      "ma": 2450,
+      "shipping": 0,
+      "frSource": {
+        "url": "https://www.idealo.fr/prix/207798582/kobo-clara-colour-black.html",
+        "host": "idealo.fr",
+        "age": "today",
+        "stock": "Prix sur comparateur"
+      },
+      "maSource": {
+        "url": "https://metasup.ma/produit/kobo-clara-colour-16go-wifi-liseuse-couleur/",
+        "host": "metasup.ma",
+        "age": "today",
+        "stock": "En stock selon la fiche"
+      },
+      "resale": null,
+      "note": "Liseuse couleur Wi-Fi 16 Go. Le comparateur français regroupe 158 avis sur le produit. Confirmer le port, la couleur de la coque et la disponibilité. Ne pas confondre avec la Clara BW.",
+      "state": "À étudier",
+      "batch": "extension-1",
+      "seen": "2026-12-26",
+      "checks": [
+        {
+          "label": "Autre fiche marocaine de la Clara Colour",
+          "url": "https://laptopland.ma/products/kobo-clara-colour-16-go"
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "name": "Sony WH-CH720N noir",
+      "category": "Audio",
+      "condition": "Neuf annoncé",
+      "fr": 55.99,
+      "ma": 1149,
+      "shipping": 0,
+      "frSource": {
+        "url": "https://www.boulanger.com/ref/000000000001187831",
+        "host": "boulanger.com",
+        "age": "today",
+        "stock": "Indisponible"
+      },
+      "maSource": {
+        "url": "https://www.electroplanet.ma/audio-hi-fi/casque-audio/casque-audio-avec-micro-sans-fil/p3022817-casque-bluetooth-wh-ch720n-bce-noir-sony.html",
+        "host": "electroplanet.ma",
+        "age": "today",
+        "stock": "Disponibilité à confirmer"
+      },
+      "resale": null,
+      "note": "Le prix français reste affiché malgré l’indisponibilité du noir en livraison et en retrait. La promotion marocaine limite aussi le prix de revente.",
+      "state": "Rupture",
+      "batch": "extension-1",
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 53,
+      "name": "Garmin Forerunner 165",
+      "category": "Montres",
+      "condition": "Neuf annoncé",
+      "fr": 174.99,
+      "ma": 2200,
+      "shipping": 0,
+      "frSource": {
+        "url": "https://www.decathlon.fr/p/montre-connectee-gps-de-running-garmin-forerunner-165-noir-gris-fonce/359163/c1m8916517",
+        "host": "decathlon.fr",
+        "age": "2 days ago",
+        "stock": "Promotion jusqu’au 28/12/2026"
+      },
+      "maSource": {
+        "url": "https://micromagma.ma/smartwatches/item/87099-Montre-gps-garmin-forerunner-165",
+        "host": "micromagma.ma",
+        "age": "today",
+        "stock": "Ajout au panier proposé"
+      },
+      "resale": null,
+      "note": "Prendre la version standard, pas la Music. Decathlon affiche 726 avis produit. La promotion française annoncée se termine le 28 décembre 2026. Vérifier le coloris au Maroc.",
+      "state": "À étudier",
+      "batch": "extension-1",
+      "seen": "2026-12-26",
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": 54,
+      "name": "Garmin vívoactive 5",
+      "category": "Montres",
+      "condition": "Neuf annoncé",
+      "fr": 174.99,
+      "ma": 2649,
+      "shipping": 0,
+      "frSource": {
+        "url": "https://www.decathlon.fr/p/montre-connectee-gps-sport-et-sante-vivoactive-5/355950/c1m8891572",
+        "host": "decathlon.fr",
+        "age": "today",
+        "stock": "Promotion jusqu’au 03/01/2027"
+      },
+      "maSource": {
+        "url": "https://metasup.ma/marque/garmin/",
+        "host": "metasup.ma",
+        "age": "today",
+        "stock": "En stock selon la fiche"
+      },
+      "resale": null,
+      "note": "Decathlon affiche 706 avis. La promotion prend fin le 3 janvier 2027. La fiche de la marque chez Metasup regroupe plusieurs montres. Chercher la ligne Vivoactive 5 et vérifier le bracelet.",
+      "state": "À étudier",
+      "batch": "extension-1",
+      "seen": "2026-12-26",
+      "validUntil": "2027-01-03"
+    },
+    {
+      "id": 55,
+      "name": "Amazfit Balance 2",
+      "category": "Montres",
+      "condition": "Neuf annoncé",
+      "fr": 239.99,
+      "ma": 2749,
+      "shipping": 0,
+      "frSource": {
+        "url": "https://www.decathlon.fr/p/montre-connectee-gps-sport-et-sante-amazfit-balance-2/381036/m9000503",
+        "host": "decathlon.fr",
+        "age": "today",
+        "stock": "Promotion jusqu’au 06/03/2027"
+      },
+      "maSource": {
+        "url": "https://electroesaada.ma/collections/home-page/products/amazfit-balance-2",
+        "host": "electroesaada.ma",
+        "age": "today",
+        "stock": "En stock selon la fiche"
+      },
+      "resale": null,
+      "note": "Decathlon affiche 105 avis et une promotion jusqu’au 6 mars 2027. Vérifier les accessoires livrés. Le tarif marocain concurrent laisse peu de place à une revente rentable.",
+      "state": "À étudier",
+      "batch": "extension-1",
+      "seen": "2026-12-26",
+      "validUntil": "2027-03-06"
+    },
+    {
+      "id": 56,
+      "name": "Huawei Watch Fit 4 Pro",
+      "category": "Montres",
+      "condition": "Neuf annoncé",
+      "fr": 139.99,
+      "ma": 1911,
+      "shipping": 0,
+      "frSource": {
+        "url": "https://www.idealo.fr/prix/206501171/huawei-watch-fit-4-pro-noir.html",
+        "host": "idealo.fr",
+        "age": "today",
+        "stock": "Prix sur comparateur"
+      },
+      "maSource": {
+        "url": "https://micromagma.ma/smartwatches/item/88578-Huawei",
+        "host": "micromagma.ma",
+        "age": "3 days ago",
+        "stock": "Ajout au panier proposé"
+      },
+      "resale": null,
+      "note": "Prix français avec livraison pour le noir. Le tarif marocain dépend du vendeur et la couleur au prix minimal reste à confirmer. Comparer les bracelets et la version Pro.",
+      "state": "Variante",
+      "batch": "extension-1",
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 57,
+      "name": "DJI Osmo Mobile 8",
+      "category": "Photo et vidéo",
+      "condition": "Neuf annoncé",
+      "fr": 102.99,
+      "ma": 1799,
+      "shipping": 0,
+      "frSource": {
+        "url": "https://www.connexion.fr/photo-video/accessoires-photo-camera-video/accessoire-photo/894-132411.html",
+        "host": "connexion.fr",
+        "age": "today",
+        "stock": "Disponibilité à confirmer"
+      },
+      "maSource": {
+        "url": "https://cameralens.ma/products/dji-osmo-mobile-8",
+        "host": "cameralens.ma",
+        "age": "today",
+        "stock": "Mentions de stock contradictoires"
+      },
+      "resale": null,
+      "note": "Le vendeur marocain décrit un module de suivi, à confirmer dans le Standard Combo français. La fiche comporte à la fois un indicateur de disponibilité et la mention « Épuisé ».",
+      "state": "Variante",
+      "batch": "extension-1",
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 58,
+      "name": "DJI Osmo Mobile 7P",
+      "category": "Photo et vidéo",
+      "condition": "Neuf annoncé",
+      "fr": 89,
+      "ma": 1449,
+      "shipping": 0,
+      "frSource": {
+        "url": "https://www.idealo.fr/prix/205934727/dji-osmo-mobile-7p.html",
+        "host": "idealo.fr",
+        "age": "today",
+        "stock": "Prix sur comparateur"
+      },
+      "maSource": {
+        "url": "https://cameralens.ma/products/dji-osmo-mobile-7p",
+        "host": "cameralens.ma",
+        "age": "today",
+        "stock": "Mentions de stock contradictoires"
+      },
+      "resale": null,
+      "note": "Le port français est inclus dans la première offre. La page marocaine mentionne sept unités et affiche aussi « Épuisé ». Confirmer le stock et le module multifonction avant achat.",
+      "state": "Écarté",
+      "batch": "extension-1",
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 59,
+      "name": "DJI Osmo Pocket 3 standard",
+      "category": "Photo et vidéo",
+      "condition": "Neuf annoncé",
+      "fr": 327.99,
+      "ma": 3938,
+      "shipping": 0,
+      "frSource": {
+        "url": "https://www.carrefour.fr/p/camera-sportive-osmo-pocket-3-dji-6941565969873",
+        "host": "carrefour.fr",
+        "age": "today",
+        "stock": "Homyard CRF · port offert"
+      },
+      "maSource": {
+        "url": "https://micromagma.ma/cameras/item/86140-Dji-Osmo-Pocket-3",
+        "host": "micromagma.ma",
+        "age": "today",
+        "stock": "Ajout au panier proposé"
+      },
+      "resale": null,
+      "note": "La place de marché Carrefour affiche 6 avis et 5/5 sur la fiche. Le partenaire Homyard CRF effectue la vente et la livraison. Confirmer facture et retour. Ne pas comparer avec le Creator Combo.",
+      "state": "À étudier",
+      "batch": "extension-1",
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 60,
+      "name": "DJI Osmo Action 5 Pro Standard Combo",
+      "category": "Photo et vidéo",
+      "condition": "Neuf annoncé",
+      "fr": 349,
+      "ma": 4099,
+      "shipping": 0,
+      "frSource": {
+        "url": "https://www.decathlon.fr/p/mp/osmo-action-5-pro-standard-combo/25321e59-d4ca-4510-b305-e93e00bf7b5f/c20",
+        "host": "decathlon.fr",
+        "age": "today",
+        "stock": "Vendu et expédié par studioSPORT"
+      },
+      "maSource": {
+        "url": "https://cameralens.ma/products/dji-osmo-action-5-pro-standard-combo",
+        "host": "cameralens.ma",
+        "age": "2 days ago",
+        "stock": "Mentions de stock contradictoires"
+      },
+      "resale": null,
+      "note": "Prix du pack Standard vendu sur Decathlon, hors port éventuel. Le site marocain contient des mentions de stock contradictoires. Ne pas comparer le kit avec le pack Adventure.",
+      "state": "Écarté",
+      "batch": "extension-1",
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 61,
+      "name": "Marshall Emberton III noir et laiton",
+      "category": "Audio",
+      "condition": "Neuf annoncé",
+      "fr": 119.99,
+      "ma": 1569,
+      "shipping": 0,
+      "frSource": {
+        "url": "https://www.idealo.fr/prix/204775225/marshall-emberton-iii.html",
+        "host": "idealo.fr",
+        "age": "today",
+        "stock": "Prix sur comparateur"
+      },
+      "maSource": {
+        "url": "https://etceinfo.ma/shop/audio-video-haut-parleurs-31/1006884-enceinte-bluetooth-marshall-emberton-iii-noir-et-laiton-2757",
+        "host": "etceinfo.ma",
+        "age": "today",
+        "stock": "Disponibilité à confirmer"
+      },
+      "resale": null,
+      "note": "Le prix livré de la déclinaison Black & Brass est retenu pour comparer précisément les finitions. Confirmer les délais et le numéro de série du modèle 1006884.",
+      "state": "À étudier",
+      "batch": "extension-1",
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 62,
+      "name": "Meta Quest 3S 128 Go",
+      "category": "Jeux",
+      "condition": "Neuf annoncé",
+      "fr": 399.9,
+      "ma": 4290,
+      "shipping": 0,
+      "frSource": {
+        "url": "https://www.megavente.fr/casque-de-realite-mixte-tout-en-un-meta-quest-3s-128gb",
+        "host": "megavente.fr",
+        "age": "today",
+        "stock": "Ajout au panier proposé"
+      },
+      "maSource": {
+        "url": "https://gamingstore.ma/accueil/327-meta-quest-3s-128-go.html",
+        "host": "gamingstore.ma",
+        "age": "today",
+        "stock": "Disponibilité à confirmer"
+      },
+      "resale": null,
+      "note": "Le prix sur la page française est supérieur à celui de certains résultats de recherche. Il ne reste que 0,10 € pour le port avant de dépasser le budget. La revente modélisée est déficitaire.",
+      "state": "Écarté",
+      "batch": "extension-1",
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 63,
+      "name": "Focusrite Scarlett Solo 4e génération",
+      "category": "Audio",
+      "condition": "Neuf annoncé",
+      "fr": 127.52,
+      "ma": 1830,
+      "shipping": 0,
+      "frSource": {
+        "url": "https://www.idealo.fr/prix/203255947/focusrite-scarlett-solo-4th-gen.html",
+        "host": "idealo.fr",
+        "age": "2 days ago",
+        "stock": "Prix sur comparateur"
+      },
+      "maSource": {
+        "url": "https://avprofessional-store.ma/product/focusrite-scarlett-solo-4e-generation/",
+        "host": "avprofessional-store.ma",
+        "age": "4 months ago",
+        "stock": "Ancienne indication de stock"
+      },
+      "resale": null,
+      "note": "La page marocaine indexée il y a quatre mois ne prouve pas le stock actuel. Confirmer le port en France et les licences encore activables. Ne pas confondre avec la 2i2.",
+      "state": "Ancien",
+      "batch": "extension-1",
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 64,
+      "name": "Samsung Galaxy Tab A9+ 64 Go Wi-Fi",
+      "category": "Tablettes",
+      "condition": "Neuf annoncé",
+      "fr": 149.99,
+      "ma": 2100,
+      "shipping": 0,
+      "frSource": {
+        "url": "https://www.auchan.fr/samsung-tablette-tactile-galaxy-tab-a9-11-wifi-64-go-bleu-marine/pr-C1779271",
+        "host": "auchan.fr",
+        "age": "today",
+        "stock": "Vendu par Auchan"
+      },
+      "maSource": {
+        "url": "https://hewta.ma/prix/tablettes/samsung/galaxy-tab-a9-11-64go",
+        "host": "hewta.ma",
+        "age": "2 days ago",
+        "stock": "Comparateur · plusieurs variantes"
+      },
+      "resale": null,
+      "note": "La fiche française vise la version Wi-Fi. Le comparateur marocain mélange des modèles et cite la référence SM-X216B 5G. Ne pas retenir ce prix sans confirmation de la référence Wi-Fi.",
+      "state": "Variante",
+      "batch": "extension-1",
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 65,
+      "name": "TP-Link Deco X50 AX3000 · pack de 2",
+      "category": "Réseau",
+      "condition": "Neuf annoncé",
+      "fr": 163.92,
+      "ma": 2083,
+      "shipping": 0,
+      "frSource": {
+        "url": "https://www.ubitech.fr/1100-systeme-mesh-wifi-6-de-3-gigabit-couverture-250m-tp-link-deco-x50-pack-de-2-4897098687079.html",
+        "host": "ubitech.fr",
+        "age": "today",
+        "stock": "En stock selon la fiche"
+      },
+      "maSource": {
+        "url": "https://www.toko.ma/reseau/tp-link/systeme-wifi-mesh-tp-link-deco-x50-ax3000-pack-de-2-3970/",
+        "host": "toko.ma",
+        "age": "yesterday",
+        "stock": "En stock chez PcPros selon Toko"
+      },
+      "resale": null,
+      "note": "Deux bornes des deux côtés. Le prix marocain courant est supérieur au minimum historique. Vérifier la révision matérielle, les alimentations et le montant du port.",
+      "state": "À étudier",
+      "batch": "extension-1",
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 66,
+      "name": "Marshall Major V noir",
+      "category": "Audio",
+      "condition": "Neuf annoncé",
+      "fr": 99.99,
+      "ma": 1210,
+      "shipping": 0,
+      "frSource": {
+        "url": "https://www.auchan.fr/marshall-casque-major-v-noir-bluetooth-autonomie-100h-pliable/pr-c12c83ad-c011-41cf-ac5a-cdc735b00240",
+        "host": "auchan.fr",
+        "age": "6 days ago",
+        "stock": "Stock à reconfirmer auprès du vendeur"
+      },
+      "maSource": {
+        "url": "https://districomputer.ma/produit/marshall-casque-major-v-bt-noir/",
+        "host": "districomputer.ma",
+        "age": "2 days ago",
+        "stock": "En stock selon la fiche"
+      },
+      "resale": null,
+      "note": "Prix de page retenu malgré une promotion plus basse encore indexée. Retrait ou port à vérifier. Demander une facture pour distinguer l’original des copies.",
+      "state": "À étudier",
+      "batch": "extension-1",
+      "seen": "2026-12-26"
+    },
+    {
+      "id": 67,
+      "name": "Insta360 Flow 2 Pro Standard",
+      "category": "Photo et vidéo",
+      "condition": "Neuf annoncé",
+      "fr": 169.99,
+      "ma": 1499,
+      "shipping": 0,
+      "frSource": {
+        "url": "https://www.studiosport.fr/products/flow-2-pro-standard-bundle",
+        "host": "studiosport.fr",
+        "age": "yesterday",
+        "stock": "Ajout au panier proposé"
+      },
+      "maSource": {
+        "url": "https://nextlevelpc.ma/stabilisateurs-telephones/97909-insta360-flow-2-pro-standard-bundle-blanc-summit.html",
+        "host": "nextlevelpc.ma",
+        "age": "today",
+        "stock": "En stock selon la fiche"
+      },
+      "resale": null,
+      "note": "Sélectionner le blanc dans la boutique française. Un autre vendeur marocain affiche 1 769 DH pour le blanc. Le calcul retient le prix le plus bas trouvé en stock.",
+      "state": "À étudier",
+      "batch": "extension-1",
+      "seen": "2026-12-26",
+      "checks": [
+        {
+          "label": "Comparer le pack chez GearShop",
+          "url": "https://www.gearshop.ma/product/5068-insta360-flow-2-pro-standard-bundle-summit-white-cinsabqb"
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "name": "DJI Mic 2 · 1 émetteur + 1 récepteur",
+      "category": "Audio",
+      "condition": "Neuf annoncé",
+      "fr": 160.32,
+      "ma": 2919,
+      "shipping": 0,
+      "frSource": {
+        "url": "https://digistore.fr/dji-mic-2-1-emetteur-1-recepteur/",
+        "host": "digistore.fr",
+        "age": "today",
+        "stock": "Expédition annoncée sous 4 à 5 jours ouvrés"
+      },
+      "maSource": {
+        "url": "https://www.leprix.ma/microphones/dji/mic-2.htm",
+        "host": "leprix.ma",
+        "age": "today",
+        "stock": "Tarif Micromagma selon Le Prix · à confirmer"
+      },
+      "resale": null,
+      "note": "Le Prix affiche 2 919 DH, contre 2 980 DH chez Micromagma. Le calcul retient le plus bas. Les visuels des deux comparateurs montrent bien un émetteur et un récepteur. Vérifier les accessoires et le stock. Le SIRET de Digistore correspond à un établissement actif, mais son unique avis sur idealo date de 2018. Confirmer le TTC et la livraison gratuite en relais au panier.",
+      "state": "À étudier",
+      "batch": "extension-1",
+      "seen": "2026-12-26",
+      "checks": [
+        {
+          "label": "Boutique marocaine · fiche à 2 980 DH",
+          "url": "https://micromagma.ma/enceintes-audio/item/85522-Microphone-sans-fil-DJI-Mic-2-Noir-1-%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%A2%E2%82%AC%C2%A0%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%A2%E2%80%9E%C2%A2%C3%83%C6%92%C3%86%E2%80%99%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%A9metteur-1-r%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%A2%E2%82%AC%C2%A0%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%A2%E2%80%9E%C2%A2%C3%83%C6%92%C3%86%E2%80%99%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%C6%92%C3%A2%E2%82%AC%C5%A1%C3%83%E2%80%9A%C3%82%C2%A9cepteur"
+        },
+        {
+          "label": "Comparer le kit et la photo en France",
+          "url": "https://www.idealo.fr/prix/203741724/dji-mic-2.html"
+        },
+        {
+          "label": "Conditions de livraison Digistore",
+          "url": "https://digistore.fr/modes-expedition/"
+        },
+        {
+          "label": "Mentions légales du vendeur français",
+          "url": "https://digistore.fr/mentions-legales/"
+        },
+        {
+          "label": "Établissement enregistré en France",
+          "url": "https://annuaire-entreprises.data.gouv.fr/etablissement/45197412500044"
+        },
+        {
+          "label": "Avis marchand · un seul avis ancien",
+          "url": "https://www.idealo.fr/marchand/316058/digistore-fr.html"
+        }
+      ]
+    }
+  ]
+}
