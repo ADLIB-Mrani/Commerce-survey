@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="theme-color" content="#153a33">
+<title>DuoPrix · France et Maroc</title><link rel="stylesheet" href="style.css?v=20261228d">
+<script src="app.js?v=20261228d" defer></script></head>
+<body><header><div class="wrap top"><a class="brand" href="#produits"><i aria-hidden="true">↗</i>DuoPrix</a><nav aria-label="Rubriques"><a href="#produits">Produits</a><a href="#tendances">Tendances</a><a href="#avantages">Avantages étudiants</a></nav></div></header>
+<main class="wrap"><div id="loading" role="status">Chargement du catalogue…</div>
+<section id="produits" hidden>
+<div class="intro"><div><div class="eyebrow">Lyon · 30 km autour du centre ou livraison en France</div><h1>Comparateur de revente</h1><p id="date"></p></div><button id="export" class="secondary">↓ &nbsp;Exporter en CSV</button></div>
+<div class="under market-head"><h2>Où veux-tu dégager un gain ?</h2><small>Choisis un marché pour filtrer les produits.</small></div>
+<div class="metrics" id="metrics" role="group" aria-label="Marché de revente">
+<button class="metric" data-market="best"><span>France ou Maroc</span><b>0</b><small>Gain dans au moins un pays</small></button>
+<button class="metric" data-market="both"><span>Les deux pays</span><b>0</b><small>France et Maroc avec droits</small></button>
+<button class="metric" data-market="fr"><span>France</span><b>0</b><small>Après frais de revente</small></button>
+<button class="metric" data-market="ma"><span>Maroc · avec droits</span><b>0</b><small>Droits simulés inclus</small></button>
+<button class="metric" data-market="free"><span>Maroc · sans droits</span><b>0</b><small>Si les droits sont nuls</small></button>
+</div>
+<div id="alert" class="alert"></div>
+<details class="params" id="settings"><summary>Hypothèses de calcul <span id="summary"></span></summary>
+<div class="fields">
+<label>Budget par produit (€)<input type="number" id="budget" value="300" min="0" max="400" step="0.01"></label>
+<label>Objectif France (€)<input type="number" id="frGoal" value="20" min="0" step="0.01"></label>
+<label>Objectif Maroc (€)<input type="number" id="goal" value="30" min="0" step="0.01"></label>
+<label>Décote France (%)<input type="number" id="frCut" value="15" min="0" max="100" step="1"></label>
+<label>Trajet de retrait (€)<input type="number" id="trip" value="0" min="0" step="0.01"></label>
+<label>Frais France (€)<input type="number" id="frFees" value="10" min="0" step="0.01"></label>
+<label>Change (DH pour 1 €)<input type="number" id="rate" value="11.08" min="0.01" step="0.01"></label>
+<label>Décote Maroc (%)<input type="number" id="cut" value="15" min="0" max="100" step="1"></label>
+<label>Frais Maroc (€)<input type="number" id="fees" value="10" min="0" step="0.01"></label>
+<label>Droits Maroc (€)<input type="number" id="tax" value="20" min="0" step="0.01"></label>
+<label>TVA et taxes Maroc (€)<input type="number" id="vat" value="0" min="0" step="0.01"></label>
+</div><div class="under"><small>Saisis le coût aller-retour du retrait. Le mode livraison utilise le port annoncé. Ajoute les commissions, retours et autres frais éventuels. <a id="exchange" target="_blank" rel="noopener noreferrer">Cours indicatif ↗</a></small><button class="text" id="reset">Réinitialiser les calculs</button></div></details>
+<div class="filters"><label>Recherche<input type="search" id="q" placeholder="Modèle, site ou ville"></label>
+<label>État<select id="etat"><option value="">Neuf et occasion</option><option value="neuf">Neuf</option><option value="occasion">Occasion</option></select></label>
+<label>Site d’achat<select id="site"><option value="">Tous les sites</option></select></label>
+<label>Catégorie<select id="cat"><option value="">Toutes</option></select></label>
+<label>Mode de remise<select id="zone"><option value="any">Retrait ou livraison</option><option value="local">Lyon · rayon 30 km</option><option value="livraison">Livraison uniquement</option></select></label>
+<label>Sélection<select id="filter"><option value="all">Tous les gains positifs</option><option value="goal">Objectif atteint</option><option value="new">Nouveautés</option></select></label>
+<label>Trier par<select id="sort"><option value="variety">Modèles variés</option><option value="local">Retrait proche en premier</option><option value="ready">Gain du marché choisi</option><option value="frNet">Gain en France</option><option value="frSale">Prix de vente en France</option><option value="margin">Gain avec droits</option><option value="free">Gain sans droits</option><option value="buy">Achat croissant</option><option value="name">Nom du produit</option><option value="recent">Plus récents</option></select></label></div>
+<div class="shortcuts" aria-label="Raccourcis"><button id="allSites">Toutes les offres</button><button id="targetOnly">Objectif atteint dans un pays</button><button id="frOnly">France ≥ 20 €</button><button id="bothOnly">Gain dans les deux pays</button><button id="twoGoals">Les deux objectifs</button></div>
+<div class="under"><b id="found"  aria-live="polite"></b><small id="hint"></small></div>
+<div class="tablebox"><table><thead><tr><th>Produit</th><th>Achat FR<small>frais connus inclus</small></th><th class="frcol">Vente France<small>estimée</small></th><th class="frcol">Gain France<small>après frais</small></th><th>Vente Maroc<small>estimée</small></th><th>Gain Maroc<small>avec droits</small></th><th>Gain Maroc<small>sans droits</small></th><th aria-label="Détails">Fiche</th></tr></thead><tbody id="rows"></tbody></table>
+<p id="empty" hidden>Aucune annonce ne répond à ces critères. <button id="clear" class="text">Voir tous les gains positifs sur ce marché</button></p></div>
+<details class="params bottom"><summary>Calcul des gains et précautions</summary>
+<p>Seuls les gains strictement positifs au centime dans le marché sélectionné sont retenus. « France ou Maroc » accepte un gain dans au moins un pays avec les droits simulés au Maroc. « Les deux pays » exige un gain en France et au Maroc avec droits. Dans les autres vues, une perte possible sur le marché alternatif reste indiquée pour éviter de s’y fier. Les objectifs initiaux sont de 20 € en France et 30 € au Maroc. « Tous les gains positifs » inclut aussi les annonces sous le seuil. La cible d’achat est plafonnée au budget. Dans la vue commune, elle retient le plus faible des deux plafonds.</p>
+<p>Le tri « Modèles variés » présente d’abord une offre par modèle, puis les autres vendeurs ou exemplaires. Les coloris et les lots peuvent différer. Une icône illustre le type de produit. Consulte la photo et la référence sur le site d’achat. Les tarifs et stocks indexés peuvent déjà avoir changé.</p>
+<p>L’achat inclut le prix affiché, le trajet de retrait ou le port français, et les frais d’achat identifiés. Le prix de revente en France provient d’une annonce comparable après décote ou d’une reprise conditionnelle sans nouvelle décote. On en retranche l’achat et les frais France. Un tiret indique une estimation indisponible ou trop ancienne. Lorsqu’un tarif neuf plus bas est connu, la fiche peut plafonner l’estimation française avant décote. Une annonce marquée vendue ne révèle pas le prix négocié.</p>
+<p>Pour le Maroc, la décote s’applique au prix de référence, plafonné si la fiche mentionne un repère plus bas. Le prix en dirhams est converti en euros, puis on retire l’achat, les frais Maroc, la TVA et les taxes saisies. Le calcul avec droits déduit aussi les droits indiqués. Les deux marchés sont des alternatives, leurs gains ne s’additionnent pas.</p>
+<p>Les relevés expirent après 14 jours au plus ou à la fin de la validité indiquée. Avant de payer, vérifie le prix au panier, le trajet, les taxes, les cotisations, la facture et le fonctionnement. Les photos et avis ne suffisent pas à établir l’authenticité. Les achats renvoient à une fiche individuelle. Les annonces de particuliers sont masquées au plus tard deux jours après contrôle. Les distances sont approximatives, à vol d’oiseau entre centres. Le retrait est prioritaire quand les deux modes sont proposés. Le filtre livraison recalcule les frais.</p>
+<p><a href="https://www.mre.gov.ma/index.php/fr/e-services/dedouanement-de-marchandises-adil" target="_blank" rel="noopener">Douane marocaine ↗</a> · <a href="https://www.douane.gouv.fr/" target="_blank" rel="noopener">Douane française ↗</a></p></details>
+</section>
+<section id="tendances" hidden><div class="intro"><div><div class="eyebrow">Maroc</div><h1>Intérêt de recherche</h1><p id="period"></p></div><a id="trendslink" class="secondary" target="_blank" rel="noopener">Google Trends ↗</a></div>
+<div class="panel"><h2>Indice moyen par recherche</h2><p>Les cinq termes sont comparés ensemble sur une échelle relative de 0 à 100. Les moyennes incluent les jours à zéro.</p><div id="bars"></div></div><div class="params"><h2>Ce que ces données permettent de conclure</h2><p>Un terme générique comme « SSD » couvre de nombreux modèles. Un indice faible peut venir du faible volume de données ou du choix des mots. Les recherches ne donnent ni le nombre de ventes ni le délai pour trouver un acheteur.</p></div></section>
+<section id="avantages" hidden><div class="intro"><div><div class="eyebrow">Études et vie quotidienne</div><h1>Avantages étudiants</h1><p id="ainfo"></p></div><button id="aexport" class="secondary">↓ &nbsp;Exporter en CSV</button></div><div class="alert">Les offres du catalogue initial sont archivées. Vérifie le tarif, les critères d’éligibilité et les droits d’usage sur le site officiel.</div>
+<div class="filters"><label>Recherche<input id="aq" type="search" placeholder="Formation, logiciel, transport…"></label><label>Catégorie<select id="acat"><option value="">Toutes</option></select></label><label>Coût<select id="cost"><option value="">Tous les tarifs</option><option value="free">Gratuit</option><option value="paid">Payant</option></select></label></div><b id="acount"></b><div class="offers" id="offers"></div></section>
+<footer>DuoPrix · Prix indicatifs, sans achat automatique. <a href="https://github.com/ADLIB-Mrani/Commerce-survey" rel="noopener" target="_blank">Code et données ↗</a></footer>
+</main><dialog id="detail"><div class="dialogtop"><b>Fiche produit</b><button id="close" class="secondary" aria-label="Fermer">Fermer ×</button></div><div id="detailbody"></div></dialog></body></html>
